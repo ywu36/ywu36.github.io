@@ -167,6 +167,7 @@ button { font: inherit; }
 .post-head { margin-bottom: 40px; text-align: center; }
 .post-head h1, .page-title { margin: 0 0 16px; font: 400 clamp(32px, 5vw, 46px)/1.15 var(--serif); }
 .page-title { margin-bottom: 32px; text-align: center; }
+.post-head .subtitle { margin: -4px 0 16px; font: italic 20px/1.4 var(--serif); color: var(--muted); }
 .byline { font: 14px var(--sans); color: var(--muted); }
 .byline a { color: var(--ink); }
 .tags { margin-top: 12px; }
