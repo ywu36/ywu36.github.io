@@ -6,11 +6,30 @@ education:
   school: University of Houston
   degree: Ph.D., Computer Vision
   years: 2013 – 2018
-# Self-introduction (About tab on the home page): one list item per paragraph, HTML links allowed
+# Self-introduction (About tab on the home page): one list item per stanza; line breaks are kept; HTML links allowed
 bio:
-  - "I'm Rein Wu, AI Ph.D. (with honors), serial entrepreneur (IndicatorLab, PredX, Narai), quant trader (HFT in crypto & mid-term in stocks), amateur gym lover."
-  - "I believe the fundamental cause of poverty is information inequality. I fight for information equality by putting financial information directly into people's hands (IndicatorLab), building an AI-assisted prediction market (PredX), building a narrative-driven prediction market (PredX+), and visualizing how information propagates with graph representations."
-  - "I am currently brewing something new. I believe that verified knowledge is the breakthrough that will get everyone on board to find their own drive, joy, and community, leaving no one behind."
+  - |
+    I'm Rein Wu,
+    AI Ph.D. (with honors),
+    serial entrepreneur (IndicatorLab, PredX, Narai),
+    quant trader (HFT in crypto & mid-term in stocks),
+    amateur gym lover.
+  - |
+    I believe the fundamental cause of poverty
+    is information inequality.
+  - |
+    I fight for information equality
+    by putting financial information directly into people's hands (IndicatorLab),
+    building an AI-assisted prediction market (PredX),
+    building a narrative-driven prediction market (PredX+),
+    and visualizing how information propagates with graph representations (Narai).
+  - |
+    I am currently brewing something new.
+  - |
+    I believe that verified knowledge is the breakthrough
+    that will get everyone on board
+    to find their own drive, joy, and community,
+    leaving no one behind.
 links:
   - { name: LinkedIn, url: "https://www.linkedin.com/in/rein-y-wu-ph-d-0811b420/" }
   - { name: Google Scholar, url: "https://scholar.google.com/citations?user=rO0hjSwAAAAJ" }
