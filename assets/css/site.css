@@ -113,6 +113,9 @@ button { font: inherit; }
 .row .diamonds { max-width: 420px; padding: 4px 0 6px; }
 .exp-row { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 18px; align-items: start; }
 .org-logo { display: block; width: 48px; height: 48px; margin-top: 3px; border: 1px solid var(--rule); border-radius: 6px; background: #fff; object-fit: contain; }
+.bio { padding-top: 10px; font: 19px/1.6 var(--serif); }
+.bio a { color: var(--accent); }
+.bio p { margin: 0 0 1em; }
 .more, .empty { margin-top: 14px; font-size: 14px; color: var(--muted); }
 .more a { color: var(--accent); }
 

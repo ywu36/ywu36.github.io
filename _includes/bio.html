@@ -1,0 +1,6 @@
+{%- comment -%} Self-introduction (About tab). Paragraphs come from `bio` in _data/profile.yml. {%- endcomment -%}
+<div class="bio">
+{%- for para in site.data.profile.bio %}
+  <p>{{ para }}</p>
+{%- endfor %}
+</div>
