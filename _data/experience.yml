@@ -1,21 +1,33 @@
 # Source: resume. Newest first.
 # key      links publications/patents (their `exp` field) to this entry
 # start/end shown as "start – end"; the sidebar shows the years only
+# short    short role shown next to the organisation in the right column
 # sidebar  true = also listed in the right column
-# logo     square org logo (160x160, assets/img/org/)
+# logo     square org logo (160x160, assets/img/org/); without one, the first letter is shown
 - key: indicatorlab
   logo: /assets/img/org/indicatorlab.png
   org: IndicatorLab Inc.
-  role: Founder
+  role: Founder & CEO
+  short: Founder & CEO
   desc: AI-driven financial risk software → the first narrative prediction market
   start: "02/2023"
   end: Present
+  where: New York, NY
+  sidebar: true
+- key: predx
+  org: PredX
+  role: Founder & CEO
+  short: Founder & CEO
+  desc: AI-assisted prediction market
+  start: "2024"
+  end: "2026"
   where: New York, NY
   sidebar: true
 - key: visa
   logo: /assets/img/org/visa.png
   org: VISA Research
   role: Staff Research Scientist, 2018 → Tech Lead, 2021 → Sr. Manager (Research Scientist IV), 2022
+  short: Staff Research Scientist
   desc: Corporate research lab of VISA Inc.
   start: "05/2018"
   end: "12/2022"
@@ -32,6 +44,7 @@
   logo: /assets/img/org/uh.png
   org: Computational Biomedicine Lab
   role: Research Assistant
+  short: Researcher
   start: "2013"
   end: "2018"
   where: Houston, TX

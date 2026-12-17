@@ -1,2 +1,2 @@
-{%- comment -%} Sidebar entry: bold title, then left/right detail. Params: title, left, right {%- endcomment -%}
-<div class="side-item"><b>{{ include.title }}</b><div class="lr"><span>{{ include.left }}</span><span>{{ include.right }}</span></div></div>
+{%- comment -%} Sidebar entry: bold title (optional tag at its right), then left/right detail. Params: title, tag, left, right {%- endcomment -%}
+<div class="side-item"><div class="lr"><b>{{ include.title }}</b>{% if include.tag %}<span class="tag">{{ include.tag }}</span>{% endif %}</div><div class="lr"><span>{{ include.left }}</span><span>{{ include.right }}</span></div></div>

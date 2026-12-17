@@ -6,7 +6,7 @@
 {%- assign pending = pats | where: "status", "pending" -%}
 {%- assign press = site.data.press | where: "exp", e.key | sort: "date" | reverse -%}
 <article class="row exp-row">
-  {% if e.logo %}<img class="org-logo" src="{{ e.logo | relative_url }}" alt="{{ e.org }} logo" width="48" height="48" loading="lazy">{% else %}<span class="org-logo"></span>{% endif %}
+  {% if e.logo %}<img class="org-logo" src="{{ e.logo | relative_url }}" alt="{{ e.org }} logo" width="48" height="48" loading="lazy">{% else %}<span class="org-logo org-letter" aria-hidden="true">{{ e.org | slice: 0 }}</span>{% endif %}
   <div>
   <span class="row-title">{{ e.org }}</span>
   <div class="row-sub">{{ e.role }}</div>

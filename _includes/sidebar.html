@@ -13,7 +13,7 @@
   {%- assign from = e.start | slice: -4, 4 -%}
   {%- if e.end == "Present" %}{% assign to = "now" %}{% else %}{% assign to = e.end | slice: -4, 4 %}{% endif -%}
   {%- capture years %}{{ from }} – {{ to }}{% endcapture -%}
-  {% include side-item.html title=e.org left=e.where right=years %}
+  {% include side-item.html title=e.org tag=e.short left=e.where right=years %}
   {%- endif %}{% endfor %}
 
   <h3 class="side-sec">Education</h3>

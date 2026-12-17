@@ -4,14 +4,14 @@ focus: [Graph Learning, Adversarial ML, AI Security, Financial Fraud Detection, 
 location: New York, USA
 education:
   school: University of Houston
-  degree: Ph.D., Computer Vision
+  degree: Ph.D., Computer Science
   years: 2013 – 2018
 photo: /assets/img/profile.jpg     # photo in the About tab (shown 5:6, cropped at the sides); remove the line for none
 # Self-introduction (About tab on the home page): one list item per stanza; line breaks are kept; HTML links allowed
 bio:
   - |
     I'm Rein Wu,
-    AI Ph.D. (with honors),
+    Ph.D. (with honors), Computer Science,
     serial entrepreneur (IndicatorLab, PredX, Narai),
     quant trader (HFT in crypto & mid-term in stocks),
     amateur gym lover.

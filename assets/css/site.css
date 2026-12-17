@@ -28,7 +28,7 @@
   --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
   --wide: 1040px;
   --narrow: 690px;
-  --side: 250px;
+  --side: 270px;
 }
 
 [hidden] { display: none !important; }
@@ -60,9 +60,6 @@ button { font: inherit; }
   border-bottom: 1px solid var(--rule);
 }
 .brand { font: 500 15px var(--sans); letter-spacing: .04em; }
-
-/* Footer */
-.foot { max-width: var(--wide); margin: 0 auto; padding: 20px 24px 40px; border-top: 1px solid var(--rule); font: 13px var(--sans); color: var(--muted); }
 
 /* Diamonds: dark = post/published/granted, light = update/pending */
 .diamonds { display: flex; flex-wrap: wrap; gap: 3px; padding: 7px 0; }
@@ -107,6 +104,7 @@ button { font: inherit; }
 .bio-photo { float: right; width: 200px; height: 240px; margin: 6px 0 16px 24px; border-radius: 100px; object-fit: cover; }
 .bio a { color: var(--accent); }
 .bio p { margin: 0 0 1.5em; }
+.org-letter { display: grid; place-items: center; background: none; font: 500 24px/1 var(--serif); color: var(--accent); }
 .more, .empty { margin-top: 14px; font-size: 14px; color: var(--muted); }
 .more a { color: var(--accent); }
 
@@ -150,9 +148,10 @@ button { font: inherit; }
 .focus { margin: 0 0 6px; padding-left: 1.1em; line-height: 1.7; color: var(--body); }
 .side-sec { margin: 14px 0 0; padding-bottom: 5px; border-bottom: 1px solid var(--rule); }
 .side-item { margin-top: 8px; font-size: 13.5px; line-height: 1.55; }
-.side-item b { font-weight: 600; }
+.side-item b { font-weight: 600; color: var(--ink); }
 .lr { display: flex; justify-content: space-between; gap: 10px; color: var(--body); }
 .lr span:last-child { white-space: nowrap; color: var(--muted); }
+.lr .tag:last-child { color: var(--body); }
 .side-links a { margin-right: 12px; white-space: nowrap; color: var(--accent); }
 .side-email { margin: 4px 0 0; font-size: 13.5px; color: var(--body); }
 
