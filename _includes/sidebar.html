@@ -6,7 +6,6 @@
   <div class="side-name">{{ site.author | upcase }}</div>
   <p class="headline">{{ profile.headline }}</p>
   <ul class="focus">{% for f in profile.focus %}<li>{{ f }}</li>{% endfor %}</ul>
-  <p class="muted">{{ profile.location }}</p>
 
   <h3 class="side-sec"><a href="{{ '/#tab-exp' | relative_url }}" data-goto="exp">Experience</a></h3>
   {%- for e in site.data.experience %}{% if e.sidebar %}

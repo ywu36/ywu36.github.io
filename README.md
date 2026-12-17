@@ -7,7 +7,7 @@ Personal site of Rein (Yuhang) Wu. Static Jekyll site built by GitHub Pages; no 
 ```
 _config.yml           site settings (address, date formats, comments, MathJax pin)
 _data/
-  profile.yml         headline, focus areas, bio (About tab), location, education, links
+  profile.yml         headline, focus areas, bio (About tab), education, links
   experience.yml      experience entries (key links pubs/patents to an entry)
   publications.yml    papers (exp = experience key)
   patents.yml         patents (status: granted | pending; exp = experience key)
