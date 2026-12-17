@@ -114,6 +114,7 @@ button { font: inherit; }
 .exp-row { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 18px; align-items: start; }
 .org-logo { display: block; width: 48px; height: 48px; margin-top: 3px; border: 1px solid var(--rule); border-radius: 6px; background: #fff; object-fit: contain; }
 .bio { padding-top: 10px; font: 19px/1.6 var(--serif); }
+.bio-photo { float: right; width: 200px; height: 240px; margin: 6px 0 16px 24px; border-radius: 100px; object-fit: cover; }
 .bio a { color: var(--accent); }
 .bio p { margin: 0 0 1.5em; }
 .more, .empty { margin-top: 14px; font-size: 14px; color: var(--muted); }
@@ -232,4 +233,5 @@ button { font: inherit; }
 @media (max-width: 520px) {
   .post-row { grid-template-columns: 1fr; }
   .thumb { display: none; }
+  .bio-photo { float: none; display: block; width: 160px; height: 192px; margin: 4px 0 18px; border-radius: 80px; }
 }

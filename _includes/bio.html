@@ -1,5 +1,6 @@
 {%- comment -%} Self-introduction (About tab). Stanzas come from `bio` in _data/profile.yml. {%- endcomment -%}
 <div class="bio">
+  {% if site.data.profile.photo %}<img class="bio-photo" src="{{ site.data.profile.photo | relative_url }}" alt="{{ site.author }}" width="200" height="240">{% endif %}
 {%- for para in site.data.profile.bio %}
   <p>{{ para | strip | newline_to_br }}</p>
 {%- endfor %}
