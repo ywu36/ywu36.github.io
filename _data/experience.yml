@@ -9,16 +9,17 @@
   org: IndicatorLab Inc.
   role: Founder & CEO
   short: Founder & CEO
-  desc: AI-driven financial risk software → the first narrative prediction market
+  desc: AI-driven financial risk software
   start: "02/2023"
   end: Present
   where: New York, NY
   sidebar: true
 - key: predx
+  logo: /assets/img/org/predx.png
   org: PredX
   role: Founder & CEO
   short: Founder & CEO
-  desc: AI-assisted prediction market
+  desc: AI-assisted prediction market → the first narrative prediction market
   start: "2024"
   end: "2026"
   where: New York, NY
