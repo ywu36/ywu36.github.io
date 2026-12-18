@@ -15,7 +15,7 @@
 :root {
   color-scheme: dark;
   --bg: #0a1a32;
-  --grid: rgba(150, 190, 255, .055);   /* blueprint lines */
+  --grid: rgba(150, 190, 255, .055);   /* blueprint lines; 28px cells (keep in step with GRID in site.js) */
   --ink: rgba(255, 255, 255, .93);
   --body: rgba(255, 255, 255, .78);
   --muted: rgba(255, 255, 255, .6);
@@ -37,6 +37,8 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 28px 28px, linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 28px 28px, var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); }
+html { cursor: url("../img/compass.svg?v=2") 16 2, auto; }   /* drafting compass; links keep the hand */
+.grid-glow { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
 a { color: inherit; text-decoration: none; }
 a:hover { opacity: .7; }
 img { max-width: 100%; height: auto; }
